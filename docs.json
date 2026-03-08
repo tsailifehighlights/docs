@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Enterprise CSM Candidate Assignment",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#7FB685",
+    "light": "#DDAE7E",
+    "dark": "#426A5A"
   },
   "favicon": "/favicon.svg",
   "navigation": {
