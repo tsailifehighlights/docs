@@ -1,4 +1,5 @@
 {
+  "_note": "theme, colors, favicon, logo, navbar, contextual, footer: retained from Mintlify starter kit; not used in the Enterprise CSM assignment but required for the docs site to run.",
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Enterprise CSM Candidate Assignment",
@@ -11,58 +12,21 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Enterprise CSM Assignment",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Task 1: Building a CS system 0-1",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "task-1-building-cs-system/customer-success-metrics",
+              "task-1-building-cs-system/expansion-levers",
+              "task-1-building-cs-system/product-stickiness-churn-prevention",
+              "task-1-building-cs-system/engineering-resource-allocation"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Task 2: Show us how to expand a customer",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "task-2-expand-customer/customer-expansion-playbook"
             ]
           }
         ]
@@ -71,14 +35,9 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
+          "anchor": "General Overview",
+          "href": "/overview/introduction",
           "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
         }
       ]
     }

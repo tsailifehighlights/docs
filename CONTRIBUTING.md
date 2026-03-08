@@ -22,7 +22,7 @@ Thank you for your interest in contributing to our documentation! This guide wil
 6. Preview your changes at `http://localhost:3000`
 7. Commit your changes and submit a pull request
 
-For more details on local development, see our [development guide](development.mdx).
+<!-- Local development: run `mint dev` in the docs directory. The development guide was part of the Mintlify starter kit and was not used in the assignment; it has been removed. -->
 
 ## Writing guidelines
 

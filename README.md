@@ -1,16 +1,6 @@
-# Mintlify Starter Kit
+# Enterprise CSM Assignment (Mintlify)
 
-Use the starter kit to get your docs deployed and ready to customize.
-
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
-
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
-
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+This repo contains the Enterprise CSM take-home assignment built with Mintlify. The API reference and the Getting started pages (quickstart, development) were removed. The **Starter kit (not used)** tab still includes essentials (customization, writing content), AI tools (Cursor, Claude Code, Windsurf), and snippets from the default Mintlify integration; those are not part of the assignment but are kept for reference.
 
 ## AI-assisted writing
 
@@ -20,9 +10,7 @@ Set up your AI coding tool to work with Mintlify:
 npx skills add https://mintlify.com/docs
 ```
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the [AI tools guides](/ai-tools) for tool-specific setup.
+This command installs Mintlify's documentation skill for your configured AI tools. The skill includes component reference, writing standards, and workflow guidance.
 
 ## Development
 
